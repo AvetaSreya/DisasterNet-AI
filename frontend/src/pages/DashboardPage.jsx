@@ -1,20 +1,21 @@
 import React from "react";
 import ModuleCard from "../components/ModuleCard";
 import DataManagementSection from "../components/DataManagementSection";
+import GISSection from "../components/GISSection";
 import { API_BASE_URL } from "../services/api";
 
 const MODULES = [
   {
     title: "Data Management",
     description:
-      "Read-only dataset catalog, validation services, and monitoring station registry (active in Milestone 3B).",
+      "Read-only dataset catalog, bounded validation services, and monitoring station registry (Milestone 3B).",
     status: "Active (3B)",
   },
   {
     title: "GIS Vulnerability Assessment",
     description:
-      "Coordinate validation and GeoJSON station layer active; catchment/boundary exposure layers scheduled next.",
-    status: "Foundation (3B)",
+      "Interactive Leaflet station map with eligibility filtering active (Milestone 3C); exposure layers scheduled next.",
+    status: "Active Map (3C)",
   },
   {
     title: "Flood Forecasting",
@@ -57,7 +58,7 @@ export default function DashboardPage({ backendStatus, healthDetails, healthErro
           <h1>DisasterNet AI</h1>
           <p className="dn-lead">
             An AI-Driven Dynamic Disaster Prediction, Evacuation Routing, and Emergency Resource
-            Management System (Milestone 3B — Data Management &amp; GIS Foundation).
+            Management System (Milestone 3C — Interactive GIS Map Integration).
           </p>
         </div>
         <div className={`dn-status-box dn-status-box-${backendStatus}`}>
@@ -68,6 +69,8 @@ export default function DashboardPage({ backendStatus, healthDetails, healthErro
           </div>
         </div>
       </section>
+
+      <GISSection />
 
       <DataManagementSection />
 

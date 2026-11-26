@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { fetchDatasets, fetchGisStations, fetchGisSummary, fetchStations } from "../services/api";
+import { fetchDatasets, fetchGisSummary, fetchStations } from "../services/api";
 
 export default function DataManagementSection() {
   const [loading, setLoading] = useState(true);
@@ -7,17 +7,15 @@ export default function DataManagementSection() {
   const [datasetsInfo, setDatasetsInfo] = useState(null);
   const [stationsInfo, setStationsInfo] = useState(null);
   const [gisSummary, setGisSummary] = useState(null);
-  const [gisGeo, setGisGeo] = useState(null);
 
   useEffect(() => {
     let active = true;
-    Promise.all([fetchDatasets(), fetchStations(), fetchGisSummary(), fetchGisStations()])
-      .then(([ds, st, sum, geo]) => {
+    Promise.all([fetchDatasets(), fetchStations(), fetchGisSummary()])
+      .then(([ds, st, sum]) => {
         if (!active) return;
         setDatasetsInfo(ds);
         setStationsInfo(st);
         setGisSummary(sum);
-        setGisGeo(geo);
         setError(null);
       })
       .catch((err) => {
@@ -35,7 +33,7 @@ export default function DataManagementSection() {
   if (loading) {
     return (
       <section className="dn-data-section">
-        <h2>Data Management &amp; GIS Foundation</h2>
+        <h2>Data Management &amp; Station Registry</h2>
         <p className="dn-section-sub">Loading registered datasets and station metadata...</p>
       </section>
     );
@@ -44,7 +42,7 @@ export default function DataManagementSection() {
   if (error) {
     return (
       <section className="dn-data-section">
-        <h2>Data Management &amp; GIS Foundation</h2>
+        <h2>Data Management &amp; Station Registry</h2>
         <div className="dn-error-box">Unable to load data management APIs: {error}</div>
       </section>
     );
@@ -56,9 +54,9 @@ export default function DataManagementSection() {
   return (
     <section className="dn-data-section">
       <div className="dn-section-header">
-        <h2>Data Management &amp; GIS Foundation</h2>
+        <h2>Data Management &amp; Station Registry</h2>
         <span className="dn-section-sub">
-          Live read-only metadata from FastAPI (Milestone 3B) — research datasets only
+          Live read-only metadata from FastAPI (Milestone 3B/3C) — research datasets only
         </span>
       </div>
 
@@ -83,16 +81,6 @@ export default function DataManagementSection() {
           <div className="dn-kpi-label">Registry Validation</div>
           <div className="dn-kpi-val">{validationOk ? "VALID" : "INVALID"}</div>
         </div>
-      </div>
-
-      <div className="dn-map-placeholder">
-        <h3>GIS Station Map Placeholder (EPSG:4326)</h3>
-        <p>
-          GeoJSON FeatureCollection ready: <strong>{gisGeo?.metadata?.included_count ?? 0}</strong> stations
-          included on map, <strong>{gisGeo?.metadata?.excluded_count ?? 0}</strong> excluded
-          (non-Mahanadi/excluded registry status). Interactive Leaflet station visualization will be
-          integrated in the next frontend milestone.
-        </p>
       </div>
 
       <div className="dn-table-wrap">

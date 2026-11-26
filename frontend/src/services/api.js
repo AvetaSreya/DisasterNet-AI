@@ -23,12 +23,14 @@ export function fetchStations() {
   return getJson("/api/v1/stations");
 }
 
-export function fetchGisStations() {
-  return getJson("/api/v1/gis/stations");
+export function fetchGisStations(includePending = false) {
+  const query = includePending ? "?include_pending=true" : "";
+  return getJson(`/api/v1/gis/stations${query}`);
 }
 
-export function fetchGisSummary() {
-  return getJson("/api/v1/gis/stations/summary");
+export function fetchGisSummary(includePending = false) {
+  const query = includePending ? "?include_pending=true" : "";
+  return getJson(`/api/v1/gis/stations/summary${query}`);
 }
 
 export { API_BASE_URL };
