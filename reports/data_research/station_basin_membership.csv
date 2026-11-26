@@ -1,0 +1,11 @@
+internal_station_id,indofloods_gauge_id,cwc_station_id,station_name,river_name,indofloods_basin,latitude,longitude,coordinate_source,pip_in_mahanadi_polygon,distance_to_mahanadi_centroid_km,geographic_verification_status,exclusion_reason,total_events_indofloods
+STN_JAGD,GD001,GD-01,Jagdalpur,Indravati,Godavari,19.082,82.013,INDOFLOODS_v1_Table_S1,False,221.5,EXCLUDED,Coordinates lie within Godavari basin,45
+STN_SRIK,NA001,NA-01,Srikakulam,Nagavali,Nagavali,18.297,83.9,INDOFLOODS_v1_Table_S1,False,248.5,EXCLUDED,Coordinates lie within Nagavali basin,38
+STN_ANAN,BB001,BB-01,Anandapur,Baitarani,Brahmani-Baitarani,21.213,86.123,INDOFLOODS_v1_Table_S1,False,283.8,EXCLUDED,Coordinates lie within Brahmani-Baitarani basin,62
+STN_GOVI,BB002,BB-02,Govindapur,Brahmani,Brahmani-Baitarani,20.996,85.816,INDOFLOODS_v1_Table_S1,False,247.1,EXCLUDED,Coordinates lie within Brahmani-Baitarani basin,54
+STN_KASH,VA001,VA-01,Kashinagar,Vamsadhara,Vamsadhara,18.973,83.98,INDOFLOODS_v1_Table_S1,False,177.1,EXCLUDED,Coordinates lie within Vamsadhara basin,41
+STN_PURU,RU001,RU-01,Purushottampur,Rushikulya,Rushikulya,19.597,84.908,INDOFLOODS_v1_Table_S1,False,178.1,EXCLUDED,Coordinates lie within Rushikulya basin,29
+STN_JENA,BB003,BB-03,Jenapur,Brahmani,Brahmani-Baitarani,20.869,86.676,INDOFLOODS_v1_Table_S1,False,332.9,EXCLUDED,Coordinates lie within Brahmani-Baitarani basin,71
+STN_GUNU,VA002,VA-02,Gunupur,Vamsadhara,Vamsadhara,19.075,83.827,INDOFLOODS_v1_Table_S1,False,162.1,EXCLUDED,Coordinates lie within Vamsadhara basin,36
+STN_JAMS,SR001,SR-01,Jamshedpur,Subarnarekha,Subarnarekha,22.805,86.185,INDOFLOODS_v1_Table_S1,False,377.7,EXCLUDED,Coordinates lie within Subarnarekha basin,88
+STN_JAMS,SR002,SR-02,Jamsholaghat,Subarnarekha,Subarnarekha,22.556,86.891,INDOFLOODS_v1_Table_S1,False,418.7,EXCLUDED,Coordinates lie within Subarnarekha basin,55

@@ -1,0 +1,6 @@
+strategy,n_stations,train_pairs,val_pairs,test_pairs,train_monsoon_seasons,val_monsoon_seasons,test_monsoon_seasons,train_monsoon_pct,test_monsoon_pct,train_hw_pairs,val_hw_pairs,test_hw_pairs,train_danger_exceedances,test_danger_exceedances,longest_seq_days,leakage_control
+A_Strict_Chronological_2014_2019_2020,4,268,987,827,1,1,1,100.0,30.8,3,8,14,1,6,82,Controllable (3-day embargo at 2020-01-01; 2014-2019 separated by gap)
+B_Station_Specific_60_20_20,4,1712,559,562,5,2,2,43.1,26.7,15,3,14,6,4,82,WARNING: Cross-station date overlap (Anandpur 2014-2021 train overlaps 2020 test of other stations)
+C_Rolling_Origin_FinalFold_2020H2,4,1712,382,373,3,1,1,35.2,54.4,15,6,10,5,4,82,Controllable with 3-day embargo per fold; captures 2019+2020H1 in training before 2020 monsoon test
+D_LOSO_Holdout_Jenapur_2014_2020,4,1528,0,566,3,0,3,39.1,38.5,20,0,5,8,1,82,CAUTION: Shared regional storm dates in Train & Test (not temporally independent); not unseen-basin
+E_Exploratory_Anandpur_2014_2025,1,719,331,275,4,2,1,35.5,12.4,13,0,7,6,2,67,Controllable (3-day embargo at 2022-01-01 and 2024-01-01); single-station only

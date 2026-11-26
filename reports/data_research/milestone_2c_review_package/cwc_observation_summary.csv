@@ -1,0 +1,11 @@
+filename,station_name,river,basin,state,file_size_bytes,total_rows,total_columns,first_observation,last_observation,unique_dates,unique_timestamps,duplicate_timestamps,nat_timestamps,missing_water_level_count,sampling_pattern
+cwc_wl_adityapur_subarnarekha_1991_2020.csv,Adityapur,Subarnarekha,Subernarekha,Jharkhand,1985171,10210,23,2019-06-12,2020-12-31,487,10210,0,0,0,hourly (median gap 60 min)
+cwc_wl_adityapur_subarnarekha_2021_2025.csv,Adityapur,Subarnarekha,Subernarekha,Jharkhand,6115364,31202,23,2021-01-01,2025-12-30,1365,31202,0,0,4,hourly (median gap 60 min)
+cwc_wl_akhuapada_1991_2020.csv,Akhuapada,Baitarani,Brahmani and Baitarni,Odisha,295684,1809,23,2014-06-16,2014-09-26,78,1809,0,0,0,hourly (median gap 60 min)
+cwc_wl_anandpur_baitarani_1991_2020.csv,Anandpur,Baitarani,Brahmani and Baitarni,Odisha,2305921,13614,23,2014-06-16,2020-12-31,673,13614,0,0,0,hourly (median gap 60 min)
+cwc_wl_anandpur_baitarani_2021_2025.csv,Anandpur,Baitarani,Brahmani and Baitarni,Odisha,3375083,19940,23,2021-01-01,2025-12-29,1116,19940,0,0,0,hourly (median gap 60 min)
+cwc_wl_govindpur_burhabalang_1991_2020.csv,Govindpur (NH5 Road Bridge),Burhabalang,Subernarekha,Odisha,201136,1104,23,2014-06-16,2014-09-26,77,1104,0,0,0,hourly (median gap 60 min)
+cwc_wl_jamshedpur_subarnarekha_1991_2020.csv,Jamshedpur,Subarnarekha,Subernarekha,Jharkhand,2658912,14695,23,2014-06-16,2020-12-31,674,14695,0,0,0,hourly (median gap 60 min)
+cwc_wl_jamsholaghat_subarnarekha_1991_2020.csv,Jamsholaghat,Subarnarekha,Subernarekha,Odisha,1612811,9433,23,2014-06-17,2020-03-18,418,9433,0,0,0,hourly (median gap 60 min)
+cwc_wl_jenapur_1991_2020.csv,Jenapur,Brahmani,Brahmani and Baitarni,Odisha,2341272,14317,23,2014-06-16,2020-12-31,673,14317,0,0,0,hourly (median gap 60 min)
+cwc_wl_rajghat_subarnarekha_1991_2020.csv,Rajghat,Subarnarekha,Subernarekha,Odisha,285626,1730,23,2014-06-16,2014-09-26,77,1730,0,0,0,hourly (median gap 60 min)

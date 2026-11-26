@@ -1,0 +1,28 @@
+station,river,basin,state,lat,lon,resource_key
+Adityapur,Subarnarekha,Subernarekha,Jharkhand,22.79138889,86.17361111,subernarekha_1991_2020
+Balimundali,Burhabalang,Subernarekha,Odisha,21.73388889,86.63333333,subernarekha_1991_2020
+Bara Ghagara,Subarnarekha,Subernarekha,Jharkhand,23.33055556,85.35888889,subernarekha_1991_2020
+Baripada,Burhabalang,Subernarekha,Odisha,21.93111111,86.71861111,subernarekha_1991_2020
+Chandanpur,Burhabalang,Subernarekha,Odisha,22.16611111,86.57138889,subernarekha_1991_2020
+Chandil Dam,Subarnarekha,Subernarekha,Jharkhand,22.97000000,86.05000000,subernarekha_1991_2020
+Fekoghat,Subarnarekha,Subernarekha,West Bengal,22.30861111,86.91638889,subernarekha_1991_2020
+Ghatsila,Subarnarekha,Subernarekha,Jharkhand,22.58055556,86.46833333,subernarekha_1991_2020
+Govindpur (NH5 Road Bridge),Burhabalang,Subernarekha,Odisha,21.54777778,86.91805556,subernarekha_1991_2020
+Jamshedpur,Subarnarekha,Subernarekha,Jharkhand,22.81555556,86.21611111,subernarekha_1991_2020
+Jamsholaghat,Subarnarekha,Subernarekha,Odisha,22.21972222,86.71666667,subernarekha_1991_2020
+Jeypore,Burhabalang,Subernarekha,Odisha,21.60916667,86.68333333,subernarekha_1991_2020
+Kanke Rd. Bridge,Subarnarekha,Subernarekha,Jharkhand,23.45000000,85.31388889,subernarekha_1991_2020
+Karkari Road Bridge,Subarnarekha,Subernarekha,Jharkhand,22.96527778,85.53888889,subernarekha_1991_2020
+Mathani Road Bridge,Subarnarekha,Subernarekha,Odisha,21.66000000,87.06000000,subernarekha_1991_2020
+Muri,Subarnarekha,Subernarekha,Jharkhand,23.37055556,85.86916667,subernarekha_1991_2020
+Paradih,Subarnarekha,Subernarekha,Jharkhand,23.11388889,85.61500000,subernarekha_1991_2020
+Rajghat,Subarnarekha,Subernarekha,Odisha,21.76777778,87.16416667,subernarekha_1991_2020
+Rajghat_1,Subarnarekha,Subernarekha,Odisha,21.76777778,87.16416667,subernarekha_1991_2020
+Rd.Bridge D/S of Chandil Dam,Subarnarekha,Subernarekha,Jharkhand,22.97083333,86.02083333,subernarekha_1991_2020
+Saraikela Rd. Bridge,Subarnarekha,Subernarekha,Jharkhand,22.69361111,85.97861111,subernarekha_1991_2020
+Adityapur,Subarnarekha,Subernarekha,Jharkhand,22.79138889,86.17361111,subernarekha_2021_2025
+Balimundali,Burhabalang,Subernarekha,Odisha,21.73388889,86.63333333,subernarekha_2021_2025
+Akhuapada,Baitarani,Brahmani and Baitarni,Odisha,20.91694444,86.27972222,brahmani_2021_2025
+Altuma,Brahmani,Brahmani and Baitarni,Odisha,20.93083333,85.51916667,brahmani_2021_2025
+Anandpur,Baitarani,Brahmani and Baitarni,Odisha,21.21111111,86.12055556,brahmani_2021_2025
+Champua_1,-,-,Odisha,22.06583330,85.68222220,discharge_odisha

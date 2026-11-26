@@ -1,0 +1,15 @@
+gauge_id,station_name,basin,state,n_indofloods_events,event_date_min,event_date_max,event_span_years,cwc_source,cwc_station_name,cwc_total_rows,cwc_obs_days,cwc_date_min,cwc_date_max,cwc_span_years,pct_days_complete_ge20hrs,mean_hourly_missing_pct,cal_span_days,cal_missing_pct,n_events_in_cwc_window,n_valid_positives,n_defensible_negatives,geo_match_confidence,temporal_match_confidence,n_events_total
+INDOFLOODS-gauge-130,Jagdalpur,Godavari,Chhattisgarh,123,1966-09-04,2020-05-21,53.7,NO_CKAN_RESOURCE,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,
+INDOFLOODS-gauge-85,Srikakulam,East flowing rivers between Mahanadi and Pennar,Andhra Pradesh,83,1990-09-04,2020-04-24,29.6,NO_CKAN_RESOURCE_INDIA_WRIS_ONLY,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,
+INDOFLOODS-gauge-739,Anandapur, Brahmni - Baitarni,Odisha,78,1972-08-14,2017-07-24,44.9,CKAN_DOWNLOADED,Anandpur,13614,1789,2014-06-16,2025-12-29,6.54,69.8,15.7,2391,71.9,5,3,659,HIGH,HIGH,
+INDOFLOODS-gauge-707,Govindapur (nh5 road bridge),Subernarekha,Odisha,48,1994-07-15,2018-10-13,24.2,CKAN_DOWNLOADED,Govindpur,1104,77,2014-06-16,2014-09-26,0.28,23.4,40.3,103,25.2,1,1,73,HIGH,HIGH,
+INDOFLOODS-gauge-768,Kashinagar,East flowing rivers between Mahanadi and Pennar,Odisha,45,2014-05-27,2019-11-01,5.4,NO_CKAN_RESOURCE_INDIA_WRIS_ONLY,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,
+INDOFLOODS-gauge-715,Purushottampur,East flowing rivers between Mahanadi and Pennar,Odisha,34,1990-10-09,2018-10-12,28.0,NO_CKAN_RESOURCE_INDIA_WRIS_ONLY,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,
+INDOFLOODS-gauge-724,Gunupur,East flowing rivers between Mahanadi and Pennar,Odisha,28,1991-07-29,2018-10-12,27.2,NO_CKAN_RESOURCE_INDIA_WRIS_ONLY,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,
+INDOFLOODS-gauge-759,Jenapur, Brahmni - Baitarni,Odisha,28,1991-08-13,2017-07-29,26.0,CKAN_DOWNLOADED,Jenapur,14317,673,2014-06-16,2020-12-31,6.54,77.9,11.4,2391,71.9,2,1,669,HIGH,CONFIRMED,28.0
+INDOFLOODS-gauge-308,Jamshedpur,Subarnarekha,Jharkhand,20,1973-09-03,2017-07-26,43.9,CKAN_DOWNLOADED,Adityapur,31202,1365,2021-01-01,2025-12-30,4.99,71.1,4.8,1825,25.2,0,0,1365,HIGH,LOW,
+INDOFLOODS-gauge-727,Jamsholaghat,Subarnarekha,Odisha,18,2004-08-15,2019-10-26,15.2,CKAN_DOWNLOADED,Jamsholaghat,9433,418,2014-06-17,2020-03-18,5.75,87.3,6.0,2102,80.1,1,1,414,HIGH,HIGH,
+INDOFLOODS-gauge-731,Rajghat,Subarnarekha,Odisha,11,2017-07-25,2018-09-24,1.2,CKAN_DOWNLOADED,Rajghat,1730,77,2014-06-16,2014-09-26,0.28,90.9,6.4,103,25.2,0,0,77,HIGH,LOW,
+INDOFLOODS-gauge-705,Rengali dam u/s,Brahmani and Baitarni,Odisha,1,2019-07-28,2019-07-28,0.0,CKAN_ACCESSIBLE_BUT_STATION_NOT_FOUND,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,
+INDOFLOODS-gauge-694,Akhuapada, Brahmni - Baitarni,Odisha,1,2018-07-23,2018-07-23,0.0,CKAN_DOWNLOADED,Akhuapada,1809,78,2014-06-16,2014-09-26,0.28,94.9,3.4,103,24.3,0,0,78,HIGH,LOW,1.0
+INDOFLOODS-gauge-734,Naraj,Mahanadi,Odisha,1,2018-07-23,2018-07-23,0.0,NO_CKAN_RESOURCE_INDIA_WRIS_ONLY,NOT_DOWNLOADED,0,0,,,0.0,0.0,100.0,0,100.0,0,0,0,,,

@@ -1,0 +1,7 @@
+station_label,gauge_id,cwc_lat,cwc_lon,imd_grid_lat,imd_grid_lon,dist_to_cell_center_km,inside_imd_grid,nearest_cell_valid_2020_days,nearest_2020_ann_mm,nb_3x3_valid_cells,nb_3x3_2020_ann_mm,has_catchment_polygon,catchment_area_km2,catchment_grid_cells,catchment_weighted_2020_ann_mm,corr_nearest_vs_catchment_2020
+Anandpur,INDOFLOODS-gauge-739,21.21111,86.12056,21.25,86.0,13.22,True,366,1812.6,9,1652.6,True,8571.9,22,1646.5,0.7811
+Jamsholaghat,INDOFLOODS-gauge-727,22.21972,86.71667,22.25,86.75,4.81,True,366,1731.8,9,1735.8,True,15956.0,35,1400.7,0.7241
+Jenapur,INDOFLOODS-gauge-759,20.87889,86.01444,21.0,86.0,13.55,True,366,1809.3,9,1784.7,True,35952.2,77,1583.1,0.5879
+Jamshedpur,INDOFLOODS-gauge-308,22.81556,86.21611,22.75,86.25,8.08,True,366,1560.6,9,1467.8,True,12719.2,30,1346.0,0.6926
+Akhuapada,INDOFLOODS-gauge-694,20.91694,86.27972,21.0,86.25,9.74,True,366,1691.8,9,1774.1,True,10110.2,26,1661.5,0.711
+Rajghat,INDOFLOODS-gauge-731,21.76778,87.16417,21.75,87.25,9.08,True,366,1644.4,7,1651.8,True,18599.7,43,1441.6,0.7401

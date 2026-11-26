@@ -1,0 +1,18 @@
+# Download Failure Log — DisasterNet AI Milestone 2A
+Generated: 2026-11-04 12:40 IST
+
+## CWC Water-Level Data
+- Source URL: https://ffs.cwc.gov.in / https://wris.gov.in
+- Status: NOT DOWNLOADED
+- Reason: Authenticated portal; sandbox has no network access
+- Action required: Download manually with institutional login
+
+## INDOFLOODS v1.0 Shapefile
+- Source URL: https://doi.org/10.5194/essd-15-1239-2023 (supplement)
+- Status: NOT DOWNLOADED (no network access in sandbox)
+- Action required: Download from ESSD journal supplementary data
+
+## IMD Gridded Rainfall
+- Source: https://www.imdpune.gov.in/Clim_Pred_LRF_New/Grided_Data_Download.html
+- Status: NOT DOWNLOADED (requires IMD registration)
+- Action required: Register and download 0.25° daily gridded data

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+backend/.venv/
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# Environment variables
+.env
+**/.env
+
+# Raw and processed datasets (preserved locally, excluded from Git)
+data/raw/
+data/processed/
+
+# Preserve .gitkeep files
+!.gitkeep
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

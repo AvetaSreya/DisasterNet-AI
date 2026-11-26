@@ -1,0 +1,72 @@
+{
+  "audit_date": "2026-11-09",
+  "milestone": "2B",
+  "tests": [
+    {
+      "test": "T1_feature_cutoff_matches_obs_date",
+      "result": "PASS",
+      "detail": "All 751 rows have matching dates"
+    },
+    {
+      "test": "T2_label_is_exactly_next_day",
+      "result": "PASS",
+      "detail": "day_diff range: 1 to 1"
+    },
+    {
+      "test": "T3_no_same_day_imd_rainfall",
+      "result": "PASS",
+      "detail": "All IMD rain features are null (deferred)"
+    },
+    {
+      "test": "T4_no_duplicate_station_date_keys",
+      "result": "PASS",
+      "detail": "All 751 rows unique"
+    },
+    {
+      "test": "T5_positive_examples_have_cwc_obs",
+      "result": "PASS",
+      "detail": "1/1 positives have CWC reading"
+    },
+    {
+      "test": "T6_no_positive_in_exclusion_zone",
+      "result": "PASS",
+      "detail": "Clean"
+    },
+    {
+      "test": "T7_no_negative_in_exclusion_zone",
+      "result": "PASS",
+      "detail": "Clean"
+    },
+    {
+      "test": "T8_no_indofloods_precipitation_variables",
+      "result": "PASS",
+      "detail": "None present"
+    },
+    {
+      "test": "T9_chronological_split_feasible",
+      "result": "PASS",
+      "detail": "Year range: 2014\u20132020 (6 years); OK"
+    },
+    {
+      "test": "T10_missing_calendar_days",
+      "result": "INFO",
+      "detail": "{'INDOFLOODS-gauge-694': 25, 'INDOFLOODS-gauge-759': 1718}"
+    },
+    {
+      "test": "T11_all_events_matched_to_station",
+      "result": "PASS",
+      "detail": "All 519 events matched"
+    },
+    {
+      "test": "T12_positive_negative_mutually_exclusive",
+      "result": "PASS",
+      "detail": "Clean"
+    }
+  ],
+  "summary": {
+    "PASS": 11,
+    "FAIL": 0,
+    "WARN": 0,
+    "INFO": 1
+  }
+}

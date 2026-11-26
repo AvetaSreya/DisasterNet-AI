@@ -1,0 +1,11 @@
+station_label,station_name,gauge_num,match_category,river,basin,obs_days_total,obs_start,obs_end,spike_excl,pairs_max_D_D1,pairs_mean_D_D1,pairs_with_lag2,pairs_with_lag3,pairs_highwater_max,n_highwater_days,consecutive_seqs,longest_consec_days,median_consec_days,flood_seasons,flood_years,warning_level_m,danger_level_m,usable_for_regression
+Anandpur_1991_2020,Anandpur,739,PROBABLE,Baitarani,Brahmani and Baitarni,673,2014-06-16,2020-12-31,0,647,647,624,610,14,15,23,106,21.0,3,2014 2019 2020,37.44,38.36,Yes
+Anandpur_2021_2025,Anandpur,739,PROBABLE,Baitarani,Brahmani and Baitarni,1116,2021-01-01,2025-12-29,1,1014,1014,948,924,5,6,66,121,6.5,5,2021 2022 2023 2024 2025,37.44,38.36,Yes
+Jamsholaghat,Jamsholaghat,727,CONFIRMED,Subarnarekha,Subernarekha,418,2014-06-17,2020-03-18,0,399,399,382,371,4,4,17,106,18.0,2,2014 2019,48.32,49.16,Yes
+Jenapur,Jenapur,759,PROBABLE,Brahmani,Brahmani and Baitarni,673,2014-06-16,2020-12-31,0,647,647,624,609,4,4,23,106,21.0,3,2014 2019 2020,22.0,23.0,Yes
+Jamshedpur,Jamshedpur,308,CONFIRMED,Subarnarekha,Subernarekha,674,2014-06-16,2020-12-31,0,649,649,627,613,0,0,22,106,21.5,3,2014 2019 2020,122.5,123.5,Yes
+Akhuapada,Akhuapada,694,PROBABLE,Baitarani,Brahmani and Baitarni,78,2014-06-16,2014-09-26,0,72,72,68,65,10,10,4,33,20.0,1,2014,17.83,17.83,Yes
+Rajghat,Rajghat,731,CONFIRMED,Subarnarekha,Subernarekha,77,2014-06-16,2014-09-26,0,70,70,65,62,4,4,5,27,19.0,1,2014,9.45,10.36,Yes
+Govindpur,Govindpur (NH5 Road Bridge),707,UNRESOLVED,Burhabalang,Subernarekha,77,2014-06-16,2014-09-26,0,72,72,68,65,3,3,4,49,12.0,1,2014,7.21,8.13,No
+Adityapur_1991_2020,Adityapur,,REJECTED,Subarnarekha,Subernarekha,487,2019-06-12,2020-12-31,0,472,472,458,448,0,0,14,106,26.0,2,2019 2020,,,No
+Adityapur_2021_2025,Adityapur,,REJECTED,Subarnarekha,Subernarekha,1365,2021-01-01,2025-12-30,0,1304,1304,1253,1232,0,0,51,348,10.0,5,2021 2022 2023 2024 2025,,,No

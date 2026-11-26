@@ -1,0 +1,2 @@
+file_path,format,size_bytes,sha256_prefix,years_covered,start_date,end_date,n_days,spatial_res_deg,lat_min,lat_max,n_lat,lon_min,lon_max,n_lon,units,missing_encoding,time_convention,readable_complete,overlaps_cwc_pairs,cwc_2020_unique_dates,cwc_2020_overlap_dates,cwc_2020_pairs_count
+D:\DisasterNet-AI\data\raw\imd\rain\2020.grd,IMD binary (.grd) IEEE-754 float32,25495560,e19532760221e687,2020,2020-01-01,2020-12-31,366,0.25,6.5,38.5,129,66.5,100.0,135,mm/day,-999.0,08:30 IST ending 24-hour accumulation (date D = 08:30 IST D-1 to 08:30 IST D),True,True,280,280,839

@@ -1,0 +1,10 @@
+station_label,files,gauge_num,match_category,river,basin,include_primary,include_limited,exclude_reason,combined_obs_days,combined_pairs_max,file_boundary_note
+Anandpur,cwc_wl_anandpur_baitarani_1991_2020.csv; cwc_wl_anandpur_baitarani_2021_2025.csv,739,PROBABLE,Baitarani,Brahmani and Baitarni,True,False,,1789,1662,"File1: 2014-06-16 to 2020-12-31 (673d); File2: 2021-01-01 to 2025-12-29 (1116d); date_overlap=0, ts_overlap=0; coord_diff=0.00m, vs_gauge739=4.77m/4.77m"
+Jamsholaghat,cwc_wl_jamsholaghat_subarnarekha_1991_2020.csv,727,CONFIRMED,Subarnarekha,Subernarekha,True,False,,418,399,Single file: 2014-06-17 to 2020-03-18
+Jenapur,cwc_wl_jenapur_1991_2020.csv,759,PROBABLE,Brahmani,Brahmani and Baitarni,True,False,,673,647,Single file: 2014-06-16 to 2020-12-31
+Jamshedpur,cwc_wl_jamshedpur_subarnarekha_1991_2020.csv,308,CONFIRMED,Subarnarekha,Subernarekha,True,False,,674,649,Single file: 2014-06-16 to 2020-12-31
+Akhuapada,cwc_wl_akhuapada_1991_2020.csv,694,PROBABLE,Baitarani,Brahmani and Baitarni,False,True,"Limited coverage (2014 monsoon only, 78 obs days)",78,72,Single file: 2014-06-16 to 2014-09-26
+Rajghat,cwc_wl_rajghat_subarnarekha_1991_2020.csv,731,CONFIRMED,Subarnarekha,Subernarekha,False,True,"Limited coverage (2014 monsoon only, 77 obs days)",77,70,Single file: 2014-06-16 to 2014-09-26
+Govindpur,cwc_wl_govindpur_burhabalang_1991_2020.csv,707,UNRESOLVED,Burhabalang,Subernarekha,False,False,Unresolved station/basin identity (CWC Burhabalang vs INDOFLOODS Subernarekha gauge-707),77,72,Single file: 2014-06-16 to 2014-09-26
+Adityapur (1991-2020),cwc_wl_adityapur_subarnarekha_1991_2020.csv,None,REJECTED,Subarnarekha,Subernarekha,False,False,Rejected station identity (no INDOFLOODS match; anomalous max WL 624.0 m),487,472,Single file: 2019-06-12 to 2020-12-31
+Adityapur (2021-2025),cwc_wl_adityapur_subarnarekha_2021_2025.csv,None,REJECTED,Subarnarekha,Subernarekha,False,False,"Systemic sensor failure (WL 125.29-1234.58 m, 9768 jumps >5m) and rejected station identity",1365,1304,Single file: 2021-01-01 to 2025-12-30

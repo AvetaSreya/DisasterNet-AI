@@ -1,0 +1,84 @@
+{
+  "global": {
+    "total_events": 4548,
+    "valid_start_end": 4548,
+    "duration_mean_days": 10.36,
+    "duration_median_days": 2.0,
+    "duration_min_days": 1,
+    "duration_max_days": 11147,
+    "duration_1_day": 1766,
+    "duration_gt30_days": 85
+  },
+  "per_gauge": [
+    {
+      "gauge_num": 739,
+      "station": "Anandpur",
+      "match_category": "PROBABLE",
+      "cwc_file": "cwc_wl_anandpur_baitarani_1991_2020.csv",
+      "total_events": 78,
+      "events_in_cwc_window": 5,
+      "total_event_days_all": 122,
+      "occ_positive_days_in_cwc_window": 5,
+      "overlapping_event_pairs": 0,
+      "onset_positive_D_count": 3,
+      "cwc_obs_days": 673,
+      "cwc_start": "2014-06-16",
+      "cwc_end": "2020-12-31",
+      "wl_consecutive_day_pairs": 647
+    },
+    {
+      "gauge_num": 727,
+      "station": "Jamsholaghat",
+      "match_category": "CONFIRMED",
+      "cwc_file": "cwc_wl_jamsholaghat_subarnarekha_1991_2020.csv",
+      "total_events": 18,
+      "events_in_cwc_window": 1,
+      "total_event_days_all": 50,
+      "occ_positive_days_in_cwc_window": 1,
+      "overlapping_event_pairs": 0,
+      "onset_positive_D_count": 1,
+      "cwc_obs_days": 418,
+      "cwc_start": "2014-06-17",
+      "cwc_end": "2020-03-18",
+      "wl_consecutive_day_pairs": 399
+    },
+    {
+      "gauge_num": 759,
+      "station": "Jenapur",
+      "match_category": "PROBABLE",
+      "cwc_file": "cwc_wl_jenapur_1991_2020.csv",
+      "total_events": 28,
+      "events_in_cwc_window": 2,
+      "total_event_days_all": 55,
+      "occ_positive_days_in_cwc_window": 1,
+      "overlapping_event_pairs": 0,
+      "onset_positive_D_count": 1,
+      "cwc_obs_days": 673,
+      "cwc_start": "2014-06-16",
+      "cwc_end": "2020-12-31",
+      "wl_consecutive_day_pairs": 647
+    },
+    {
+      "gauge_num": 308,
+      "station": "Jamshedpur",
+      "match_category": "CONFIRMED",
+      "cwc_file": "cwc_wl_jamshedpur_subarnarekha_1991_2020.csv",
+      "total_events": 20,
+      "events_in_cwc_window": 1,
+      "total_event_days_all": 26,
+      "occ_positive_days_in_cwc_window": 0,
+      "overlapping_event_pairs": 0,
+      "onset_positive_D_count": 0,
+      "cwc_obs_days": 674,
+      "cwc_start": "2014-06-16",
+      "cwc_end": "2020-12-31",
+      "wl_consecutive_day_pairs": 649
+    }
+  ],
+  "matched_duration_stats": {
+    "mean": 1.76,
+    "median": 1.0,
+    "max": 10,
+    "pct_single_day": 52.1
+  }
+}
