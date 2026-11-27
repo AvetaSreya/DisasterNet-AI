@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { MapContainer, Marker, TileLayer, Tooltip, useMap } from "react-leaflet";
+import { GeoJSON, MapContainer, Marker, Pane, TileLayer, Tooltip, useMap } from "react-leaflet";
 import L from "leaflet";
 import "leaflet/dist/leaflet.css";
 
@@ -39,10 +39,14 @@ function FitBounds({ features }) {
 
 export default function StationMap({
   features,
+  catchmentFeatures = [],
+  showCatchments = true,
   loading,
   error,
   selectedStationId,
+  selectedCatchmentId,
   onSelectStation,
+  onSelectCatchment,
 }) {
   const [tileError, setTileError] = useState(false);
 
@@ -99,6 +103,41 @@ export default function StationMap({
           />
           <FitBounds features={features} />
 
+          {showCatchments && catchmentFeatures.length > 0 && (
+            <Pane name="catchments" style={{ zIndex: 350 }}>
+              <GeoJSON
+                key={`catchments-${catchmentFeatures.length}-${selectedCatchmentId || "none"}`}
+                data={{ type: "FeatureCollection", features: catchmentFeatures }}
+                style={(feature) => {
+                  const p = feature?.properties || {};
+                  const isSel = p.catchment_id === selectedCatchmentId;
+                  const isProbable = p.eligibility_status === "probable";
+                  return {
+                    color: isSel ? "#0f172a" : isProbable ? "#2563eb" : "#059669",
+                    weight: isSel ? 3 : 2,
+                    dashArray: isProbable ? "6 4" : undefined,
+                    fillColor: isProbable ? "#3b82f6" : "#10b981",
+                    fillOpacity: isSel ? 0.32 : 0.16,
+                  };
+                }}
+                onEachFeature={(feature, layer) => {
+                  const p = feature?.properties || {};
+                  const area =
+                    p.drainage_area_km2 != null ? `${p.drainage_area_km2} km²` : "Area N/A";
+                  layer.bindTooltip(
+                    `<strong>${p.catchment_name || p.catchment_id}</strong><br/>${p.eligibility_status} · ${area}`,
+                    { sticky: true }
+                  );
+                  layer.on({
+                    click: () => {
+                      if (onSelectCatchment) onSelectCatchment(p);
+                    },
+                  });
+                }}
+              />
+            </Pane>
+          )}
+
           {features.map((feat) => {
             const [lon, lat] = feat.geometry.coordinates;
             const props = feat.properties;
@@ -133,6 +172,14 @@ export default function StationMap({
         <span className="dn-legend-item">
           <span className="dn-marker dn-marker-pending dn-legend-dot">?</span>
           Pending candidate (unverified telemetry)
+        </span>
+        <span className="dn-legend-item">
+          <span className="dn-legend-poly dn-legend-poly-confirmed" />
+          Confirmed catchment boundary
+        </span>
+        <span className="dn-legend-item">
+          <span className="dn-legend-poly dn-legend-poly-probable" />
+          Probable catchment boundary
         </span>
       </div>
     </div>

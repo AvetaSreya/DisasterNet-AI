@@ -33,4 +33,27 @@ export function fetchGisSummary(includePending = false) {
   return getJson(`/api/v1/gis/stations/summary${query}`);
 }
 
+export function fetchCatchments() {
+  return getJson("/api/v1/gis/catchments");
+}
+
+export function fetchCatchmentSummary() {
+  return getJson("/api/v1/gis/catchments/summary");
+}
+
+export function fetchHistoricalObservations(stationId, { startDate, endDate, limit = 15 } = {}) {
+  const params = new URLSearchParams();
+  if (startDate) params.set("start_date", startDate);
+  if (endDate) params.set("end_date", endDate);
+  if (limit) params.set("limit", String(limit));
+  const qs = params.toString();
+  return getJson(
+    `/api/v1/gis/stations/${encodeURIComponent(stationId)}/historical-observations${qs ? `?${qs}` : ""}`
+  );
+}
+
+export function fetchObservationSummary(stationId) {
+  return getJson(`/api/v1/gis/stations/${encodeURIComponent(stationId)}/observation-summary`);
+}
+
 export { API_BASE_URL };

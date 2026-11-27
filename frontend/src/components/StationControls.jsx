@@ -7,7 +7,10 @@ export default function StationControls({
   onToggleProbable,
   showPending,
   onTogglePending,
+  showCatchments,
+  onToggleCatchments,
   displayedFeatures,
+  displayedCatchmentsCount,
 }) {
   const counts = displayedFeatures.reduce(
     (acc, feat) => {
@@ -49,11 +52,21 @@ export default function StationControls({
           />
           <span>Show pending candidate stations</span>
         </label>
+
+        <label className="dn-checkbox-label">
+          <input
+            type="checkbox"
+            checked={showCatchments}
+            onChange={(e) => onToggleCatchments(e.target.checked)}
+          />
+          <span>Show catchment boundaries</span>
+        </label>
       </div>
 
       <p className="dn-gis-disclaimer">
-        Pending candidate stations have unverified identity or telemetry association and are never
-        represented as confirmed monitoring stations.
+        Research visualization only: displays verified monitoring stations, INDOFLOODS catchment
+        boundaries, and historical observed water levels. Not an operational flood forecast or risk
+        score. Pending candidate stations have unverified identity or telemetry association.
       </p>
 
       <div className="dn-gis-summary-bar" aria-label="Displayed Station Summary">
@@ -68,6 +81,9 @@ export default function StationControls({
         </span>
         <span className="dn-sum-item">
           Pending candidates: <strong>{counts.pending}</strong>
+        </span>
+        <span className="dn-sum-item">
+          Catchments: <strong>{displayedCatchmentsCount}</strong>
         </span>
       </div>
     </div>

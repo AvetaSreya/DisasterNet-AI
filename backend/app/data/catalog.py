@@ -183,6 +183,18 @@ REGISTERED_DATASETS: Dict[str, DatasetEntry] = {
         date_range="2014, 2019, 2021-2025 (2020 in legacy archive)",
         record_summary="7 annual .grd files in active workspace",
     ),
+    "eligible_catchments": DatasetEntry(
+        dataset_id="eligible_catchments",
+        name="Eligible Station Catchment Boundaries (INDOFLOODS)",
+        relative_path="data/application/eligible_catchments.geojson",
+        file_format="GeoJSON",
+        category="application",
+        source="INDOFLOODS Catchments + Station Registry",
+        milestone="Milestone 3D.1",
+        approved_for_app=True,
+        read_write_policy="READ_ONLY",
+        record_summary="3 catchment polygons for eligible stations (2 confirmed, 1 probable)",
+    ),
 }
 
 
